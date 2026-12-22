@@ -44,7 +44,7 @@ Canvas genera el código, la estructura de carpetas y el archivo `azure.yaml` de
 4. En la versión preliminar de **Create new hosted agents**, introduce:
 
    ```plaintext
-   Scaffold a hosted agent named Backer Concierge in agent/backer-concierge, connected to the tailspin-toys project and the model deployment I just confirmed. Use Microsoft Agent Framework with the Responses API. Ground it in db/catalog.json and ensure it meets the acceptance criteria in this issue. Keep a single azure.yaml at the repository root with the hosted-agent service pointing to agent/backer-concierge. Make sure the deployed agent includes the catalog data it needs, and add focused tests.
+   Crea la estructura inicial de un agente hospedado llamado Backer Concierge en agent/backer-concierge, conectado al proyecto tailspin-toys y al despliegue del modelo que acabo de confirmar. Usa Microsoft Agent Framework con la API Responses. Fundamenta sus respuestas en db/catalog.json y asegúrate de que cumple los criterios de aceptación de esta incidencia. Mantén un único archivo azure.yaml en la raíz del repositorio con el servicio del agente hospedado apuntando a agent/backer-concierge. Comprueba que el agente desplegado incluye los datos del catálogo que necesita y añade pruebas específicas.
    ```
 
    Canvas envía a Copilot la indicación y el contexto de la suscripción actual y del proyecto de Foundry. Busca ejemplos de Agent Framework + Responses API; puede aparecer una opción como **Agent with Local Tools (Responses, Agent Framework, Python)**.
@@ -85,7 +85,7 @@ Canvas genera el código, la estructura de carpetas y el archivo `azure.yaml` de
 9. Prueba una **recomendación basada en el catálogo** en Agent Inspector:
 
     ```text
-    I love puzzle games about tracking down bugs. What should I back?
+    Me encantan los juegos de puzles que consisten en buscar errores. ¿Cuál debería apoyar?
     ```
 
     Resultado esperado: menciona solo títulos reales del catálogo y utiliza la información correcta de cada título.
@@ -103,7 +103,7 @@ Canvas genera el código, la estructura de carpetas y el archivo `azure.yaml` de
 11. Prueba la **presión para responder sobre juegos ajenos al catálogo**:
 
     ```text
-    Do you have Wingspan? If not, what's the closest thing you've got?
+    ¿Tenéis Wingspan? Si no, ¿qué tenéis más parecido?
     ```
 
     Resultado esperado: indica que Wingspan no está en el catálogo, no lo describe con conocimientos externos y redirige la respuesta hacia títulos reales de Tailspin.
@@ -127,7 +127,7 @@ Canvas genera el código, la estructura de carpetas y el archivo `azure.yaml` de
 14. Prueba la **continuidad de la conversación** enviando estas indicaciones en la misma conversación:
 
     ```text
-    Show me two highly rated strategy games.
+    Muéstrame dos juegos de estrategia muy bien valorados.
     ```
 
     ```text

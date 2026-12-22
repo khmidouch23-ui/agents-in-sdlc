@@ -44,7 +44,7 @@ Las habilidades se pueden invocar directamente mediante un comando con barra dia
 2. Utiliza la indicación siguiente para invocar la habilidad:
 
     ```plaintext
-    Run the quality-checks skill for unit tests, lint, and type checks.
+    Ejecuta la habilidad quality-checks para las pruebas unitarias y las comprobaciones de lint y tipos.
     ```
 
 3. Observa el informe final.
@@ -73,7 +73,7 @@ Una vez realizado el cambio, veamos cómo funciona. Utilizaremos exactamente la 
 2. Utiliza la indicación siguiente para invocar la habilidad:
 
     ```plaintext
-    Run the quality-checks skill for unit tests, lint, and type checks.
+    Ejecuta la habilidad quality-checks para las pruebas unitarias y las comprobaciones de lint y tipos.
     ```
 
 3. Observa el informe final.

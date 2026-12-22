@@ -12,7 +12,7 @@ Las habilidades viven en la carpeta `.github/skills` de un proyecto, o globalmen
 ```yaml
 ---
 name: make-contribution
-description: All changes to code must follow the guidance documented in the repository. Before any issue is filed, branch is made, commits generated, or pull request (or PR) created, a search must be done to ensure the right steps are followed. Whenever asked to create an issue, commit messages, to push code, or create a PR, use this skill so everything is done correctly.
+description: Todos los cambios de código deben seguir las indicaciones documentadas en el repositorio. Antes de crear una incidencia, una rama, confirmaciones o una solicitud de incorporación de cambios (PR), se debe realizar una búsqueda para garantizar que se siguen los pasos adecuados. Cuando se solicite crear una incidencia, mensajes de confirmación, enviar cambios o crear una PR, usa esta habilidad para que todo se haga correctamente.
 ---
 ```
 
@@ -83,7 +83,7 @@ Como se indicó antes, Copilot CLI invoca automáticamente las habilidades. Como
 1. Pídele a Copilot que cree una PR con el siguiente prompt:
 
     ```
-    Can you please create a pull request for me!
+    ¿Puedes crear una solicitud de incorporación de cambios por mí?
     ```
 
 2. Copilot confirmará la solicitud. Al cabo de unos instantes, verás que Copilot indica que está utilizando la habilidad **make-contribution**.

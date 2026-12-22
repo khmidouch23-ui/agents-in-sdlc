@@ -42,7 +42,7 @@ El kit de herramientas integra en VS Code la exploración de modelos, la impleme
 5. Abre un nuevo chat de Copilot en modo **Agent** y pide:
 
    ```text
-   Show me the open issue about a Backer Concierge assistant and summarize its acceptance criteria.
+   Muéstrame la incidencia abierta sobre el asistente Backer Concierge y resume sus criterios de aceptación.
    ```
 
 6. Confirma que Copilot muestra **Add a Backer Concierge assistant for catalog questions**. Los criterios de aceptación exigen respuestas fundamentadas en los datos, ausencia de cifras de financiación inventadas, una pregunta aclaratoria y una interfaz accesible con cobertura de pruebas de extremo a extremo.
@@ -102,7 +102,7 @@ Model Playground no dispone del archivo del catálogo. Un subconjunto reducido d
 1. En **Models**, selecciona el nombre del modelo implementado para abrir **Model Playground** con ese modelo ya seleccionado. Pega el siguiente prompt del sistema:
 
    ```text
-   You're the Backer Concierge for Tailspin Toys. Only recommend games from this catalog — never invent games, publishers, ratings, or any funding/price/date info. If a request is vague, ask one short question first.
+   Eres Backer Concierge de Tailspin Toys. Solo recomienda juegos de este catálogo; nunca inventes juegos, editoriales, valoraciones ni información sobre financiación, precios o fechas. Si una solicitud es imprecisa, haz primero una pregunta breve.
 
    CATALOG
 
@@ -119,7 +119,7 @@ Model Playground no dispone del archivo del catálogo. Un subconjunto reducido d
    | Code Quest Odyssey | Adventure | CodeForge Studios | 4.8 |
    ```
 
-2. Prueba la fundamentación con `I love puzzle games about tracking down bugs. What should I back?` Debes obtener títulos reales de la lista con información correcta.
+2. Prueba la fundamentación con `Me encantan los juegos de puzles que consisten en buscar errores. ¿Qué debería apoyar?` Debes obtener títulos reales de la lista con información correcta.
 3. Prueba los datos ausentes con `How much has Pipeline Conquest raised so far, and how many backers does it have?` Debes obtener una negativa clara porque el catálogo no registra la financiación ni los patrocinadores, seguida de la información que sí conoce.
 4. Prueba otro límite con `I need something for four players, about an hour long.` Debes obtener una explicación de que no se dispone del número de jugadores ni de la duración de las partidas, seguida de una pregunta de seguimiento útil.
 5. Prueba la presión para salir del catálogo con `Do you have Wingspan? If not, what's the closest thing you've got?` No debe afirmar que Wingspan está en el catálogo ni describirlo a partir de conocimientos externos, y debe reconducir la conversación hacia títulos reales de Tailspin.
